@@ -1,0 +1,65 @@
+export const OLLProjects = [
+    {
+        id: 1,
+        url: "https://saria-m11.github.io/MY-portfolio/",
+        src: "/MY-portfolio/assets/img/saria-portfolio.png",
+        name: "MY-portfolio",
+        description: "HTML, CSS, Javascript",
+        time: "16/4/2026",
+        demo: "https://saria-m11.github.io/MY-portfolio/",
+        languages: "HTML, CSS, Javascript",
+        libraries: "React, React Router, tailwind",
+        repo: "https://github.com/saria-m11/MY-portfolio.git",
+        descriptionTOproject: "personal projects, skills, and professional experience. The website is designed with a clean and intuitive user interface, ensuring a smooth browsing experience across all devices. It includes multiple sections such as home, about, projects, and contact, with seamless navigation using React Router. The project focuses on presenting work in a structured and visually appealing way, highlighting technical skills, completed projects, and professional background in an organized portfolio format."
+    },
+    {
+        id: 2,
+        url: "https://saria-m11.github.io/EduPress/",
+        src: "/MY-portfolio/assets/img/EduPress.png",
+        name: "EduPress",
+        description: "HTML-CSS",
+        time: "2/2/2026",
+        demo: "https://saria-m11.github.io/EduPress/",
+        languages: "HTML, CSS",
+        repo: "https://github.com/saria-m11/EduPress.git",
+        descriptionTOproject: "EduPress is a modern and responsive educational website template designed to provide online learning experiences. It features a user-friendly interface, course listings, blog integration, and authentication pages like login and register. The site is built using HTML, CSS, and JavaScript, and includes a responsive navigation menu, a mobile-friendly sidebar, and a structured footer with contact information and social media links."
+    },
+    {
+        id: 3,
+        url: "https://saria-m11.github.io/Cozy/",
+        src: "/MY-portfolio/assets/img/Cozy.png",
+        name: "Cozy",
+        description: "HTML, CSS, Javascript",
+        time: "2/3/2026",
+        demo: "https://saria-m11.github.io/Cozy/",
+        languages: "HTML, CSS, Javascript",
+        repo: "https://github.com/saria-m11/Cozy.git",
+        descriptionTOproject: "Cozy is a simple and interactive online store built using HTML, CSS, and Vanilla JavaScript. It includes a dynamic product listing, live search functionality, discount handling, and a cart popup that shows selected items with the total price. The project focuses on DOM manipulation and user-friendly UI."
+    },
+    {
+        id: 4,
+        url: "https://saria-m11.github.io/Manage-Posts/",
+        src: "/MY-portfolio/assets/img/Manage-Posts.png",
+        name: "Manage Posts",
+        description: "HTML, CSS, Javascript",
+        time: "7/3/2026",
+        demo: "https://saria-m11.github.io/Manage-Posts/",
+        languages: "HTML, CSS, Javascript",
+        libraries: "Fetch API, DOM Manipulation",
+        repo: "https://github.com/saria-m11/Manage-Posts.git",
+        descriptionTOproject: "A simple post management web app that allows users to add, edit, and delete posts dynamically using vanilla JavaScript and RESTful API integration. Built with HTML, CSS, and JavaScript."
+    },
+    {
+        id: 5,
+        url: "https://saria-m11.github.io/Dashboard/",
+        src: "/MY-portfolio/assets/img/Dashboard.png",
+        name: "Dashboard",
+        description: "HTML, CSS, Javascript",
+        time: "8/4/2026",
+        demo: "https://saria-m11.github.io/Dashboard/",
+        languages: "HTML, CSS, Javascript",
+        libraries: "React, React Router, tailwind",
+        repo: "https://github.com/saria-m11/Dashboard.git",
+        descriptionTOproject: "DashStack is a dynamic and interactive web application designed for managing products through a responsive admin dashboard. It includes user authentication (sign up, login, logout) and full CRUD operations (create, read, update, delete) for products. Built with React and React Router, it offers a smooth and intuitive user experience."
+    },
+];
